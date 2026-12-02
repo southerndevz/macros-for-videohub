@@ -1,5 +1,7 @@
 # Macros for Videohub
 
+![Macros for Videohub on a Windows PC, a Mac and a tablet](docs/media/banner.png)
+
 Macro and salvo controller for Videohub video routers. Save the current routing
 as a macro, recall it with a press of a button, and observe state changes
 even when the routing is changed from another panel or software.
@@ -9,6 +11,15 @@ even when the routing is changed from another panel or software.
 - Per-router macros: each Videohub keeps its own set, keyed by its unique ID.
 - Import and export as plain, readable JSON.
 - Layouts for desktop, tablet and phone.
+
+## See it in action
+
+![Recalling macros on the Videohub simulator](docs/media/demo.gif)
+
+Recorded against the built-in simulator (`pnpm mock`). The highlight follows the
+router's live routing, including the change made from another controller
+halfway through. With Use TAKE on, the first press arms a macro and the second
+sends it.
 
 ## Install
 
