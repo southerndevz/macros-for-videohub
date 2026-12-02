@@ -12,12 +12,11 @@ even when the routing is changed from another panel or software.
 - Import and export as plain, readable JSON.
 - Layouts for desktop, tablet and phone.
 
-## See it in action
+## Screenshots
 
 ![Recalling macros on the Videohub simulator](docs/media/demo.gif)
 
-Recorded against the built-in simulator (`pnpm mock`). The highlight follows the
-router's live routing, including the change made from another controller
+The highlight follows the router's live routing, including the change made from another controller
 halfway through. With Use TAKE on, the first press arms a macro and the second
 sends it.
 
