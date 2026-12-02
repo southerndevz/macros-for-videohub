@@ -1,0 +1,40 @@
+{
+  "name": "@videohub/desktop",
+  "productName": "Macros for Videohub",
+  "version": "0.1.2",
+  "description": "Macro and salvo controller for Videohub video routers",
+  "author": "Southern Developers",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "main": "dist/electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 3000",
+    "proxy": "tsx ws-proxy.ts",
+    "dev:full": "concurrently --names \"bridge,vite\" --prefix-colors \"yellow,cyan\" \"pnpm proxy\" \"pnpm dev\"",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.node.json",
+    "build": "pnpm build:public",
+    "build:public": "pnpm typecheck && vite build",
+    "build:server": "pnpm build:public && tsx scripts/bundle.ts server",
+    "serve": "node dist/server/server.cjs",
+    "build:win": "pnpm build:public && tsx scripts/bundle.ts electron && electron-builder --win --publish never",
+    "build:mac": "pnpm build:public && tsx scripts/bundle.ts electron && electron-builder --mac --publish never",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/ws": "^8.18.2",
+    "@videohub/hub-core": "workspace:*",
+    "@videohub/protocol": "workspace:*",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^33.2.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "ws": "^8.22.0",
+    "zustand": "^4.5.5"
+  }
+}

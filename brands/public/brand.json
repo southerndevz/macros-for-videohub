@@ -1,0 +1,43 @@
+{
+  "appName": "Macros for Videohub",
+  "logo": {
+    "file": "logo.svg",
+    "alt": "Macros for Videohub",
+    "height": 46,
+    "heightPhone": 30
+  },
+  "typography": {
+    "fontFamily": "Open Sans",
+    "googleFonts": "Open+Sans:wght@300;400;600;700",
+    "fontFiles": [],
+    "titleWeight": 300
+  },
+  "colors": {
+    "accent": "#ffa800"
+  },
+  "deviceImages": "generic",
+  "defaultHubs": [],
+  "seedDemoMacros": false,
+  "about": {
+    "description": "Macro and salvo controller for Videohub video routers. Save the current routing as a macro, recall it with one press, and observe which macro is live.",
+    "creator": "southerndevz",
+    "company": "Southern Developers",
+    "copyright": "Copyright © 2026 Sibonelo Francis Gwala, trading as Southern Developers",
+    "license": {
+      "name": "MIT License with Commons Clause",
+      "summary": "Free to use, modify, and share. Source code available for contribution. You may not sell the software, or a product or service whose value comes substantially from it.",
+      "url": "https://github.com/southerndevz/macros-for-videohub/blob/main/LICENSE"
+    },
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/southerndevz/macros-for-videohub"
+      },
+      {
+        "label": "About Developer",
+        "url": "https://github.com/southerndevz"
+      }
+    ],
+    "disclaimer": "Macros for Videohub is an independent project, not affiliated with or endorsed by Blackmagic Design. Videohub is a trademark of Blackmagic Design Pty Ltd."
+  }
+}

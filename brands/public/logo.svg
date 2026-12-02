@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Placeholder mark. Replace this file (or point brand.json "logo.file" at a PNG/TIFF/SVG) with your own logo. -->
+  <path d="M4 18L10 14L16 18L10 22L4 18Z" fill="#E69500"/>
+  <path d="M4 18L10 22V28L4 24V18Z" fill="#C47D00"/>
+  <path d="M10 22L16 18V24L10 28V22Z" fill="#FFA800"/>
+  <path d="M16 18L22 14L28 18L22 22L16 18Z" fill="#E69500"/>
+  <path d="M16 18L22 22V28L16 24V18Z" fill="#C47D00"/>
+  <path d="M22 22L28 18V24L22 28V22Z" fill="#FFA800"/>
+  <path d="M10 9L16 5L22 9L16 13L10 9Z" fill="#FFB72B"/>
+  <path d="M10 9L16 13V19L10 15V9Z" fill="#E69500"/>
+  <path d="M16 13L22 9V15L16 19V13Z" fill="#FFA800"/>
+</svg>

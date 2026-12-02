@@ -1,0 +1,41 @@
+# Node & dependencies
+node_modules/
+.pnpm-store/
+dist/
+build/
+out/
+release/
+.next/
+.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test & Coverage
+coverage/
+*.lcov
+
+# Temporary / probe dumps
+scripts/dumps/
+
+# Generated per-brand assets (logo, compressed device images)
+apps/desktop/.brand/

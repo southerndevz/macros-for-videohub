@@ -1,0 +1,27 @@
+{
+  "name": "macros-for-videohub",
+  "version": "0.1.2",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "description": "Macro and salvo controller for Videohub video routers",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "vitest run",
+    "mock": "pnpm --filter @videohub/mock-videohub start",
+    "dev": "pnpm --filter @videohub/desktop dev:full",
+    "build:public": "pnpm --filter @videohub/desktop build:public",
+    "build:win": "pnpm -r --filter \"./packages/**\" build && pnpm --filter @videohub/desktop build:win",
+    "build:mac": "pnpm -r --filter \"./packages/**\" build && pnpm --filter @videohub/desktop build:mac",
+    "build:server": "pnpm -r --filter \"./packages/**\" build && pnpm --filter @videohub/desktop build:server",
+    "serve": "pnpm --filter @videohub/desktop serve",
+    "build:image-pack": "tsx scripts/image-pack.ts",
+    "probe": "tsx scripts/probe.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8",
+    "tsx": "^4.19.2",
+    "sharp": "^0.33.5",
+    "@types/node": "^22.10.7"
+  }
+}

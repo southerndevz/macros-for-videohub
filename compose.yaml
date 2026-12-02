@@ -1,0 +1,21 @@
+services:
+  macros-for-videohub:
+    image: ghcr.io/southerndevz/macros-for-videohub:latest
+    ports:
+      - "8080:8080"
+    environment:
+      # Password for the first sign-in; you'll be asked to change it.
+      ADMIN_PASSWORD: admin
+      # REQUIRE_LOGIN: "false"
+    volumes:
+      # Saved Videohubs, macros and the admin password.
+      - data:/data
+      # Optional: a compiled image pack (pnpm build:image-pack <name>).
+      # - ./image-pack:/data/image-pack:ro
+    restart: unless-stopped
+    # To find Videohubs on the network automatically (Linux hosts only),
+    # replace "ports" above with:
+    # network_mode: host
+
+volumes:
+  data:

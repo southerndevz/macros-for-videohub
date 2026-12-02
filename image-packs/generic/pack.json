@@ -1,0 +1,14 @@
+{
+  "name": "Generic routers",
+  "images": [
+    { "match": "mini 4x2", "file": "router-mini-4x2.svg" },
+    { "match": "mini 6x2", "file": "router-mini-6x2.svg" },
+    { "match": "mini 8x4", "file": "router-mini-8x4.svg" },
+    { "match": "videohub 10x10", "file": "router-10x10.svg" },
+    { "match": "videohub 20x20", "file": "router-20x20.svg" },
+    { "match": "videohub 40x40", "file": "router-40x40.svg" },
+    { "match": "videohub 80x80", "file": "router-80x80.svg" },
+    { "match": "videohub 120x120", "file": "router-120x120.svg" }
+  ],
+  "fallback": "router-20x20.svg"
+}

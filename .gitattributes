@@ -1,0 +1,10 @@
+# Keep LF line endings on every platform: the Videohub protocol and its
+# test fixtures are newline-sensitive.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.webp binary
+*.tif binary
+*.ico binary
+*.woff2 binary

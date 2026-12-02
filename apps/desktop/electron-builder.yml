@@ -1,0 +1,34 @@
+appId: dev.southerndevz.macros-for-videohub
+productName: Macros for Videohub
+copyright: Copyright © 2026 Sibonelo Francis Gwala, trading as Southern Developers
+directories:
+  output: release
+  buildResources: dist/build-res
+# Everything is bundled, so only the built files go in.
+files:
+  - package.json
+  - dist/electron/**
+  - dist/public/**
+asar: true
+npmRebuild: false
+
+win:
+  target: nsis
+  icon: dist/build-res/icon.png
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Macros-for-Videohub-Setup-${version}.${ext}
+  shortcutName: Macros for Videohub
+
+mac:
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+  # Ad-hoc signed: opens on Apple Silicon without an Apple Developer ID.
+  identity: "-"
+  hardenedRuntime: false
+  category: public.app-category.video
+  icon: dist/build-res/icon.png
+  artifactName: Macros-for-Videohub-${version}-${arch}.${ext}

@@ -1,0 +1,12 @@
+.git
+**/node_modules
+**/dist
+**/release
+*.log
+# Only the public brand and the generic picture pack go into the image.
+brands/*
+!brands/public
+!brands/README.md
+image-packs/*
+!image-packs/generic
+!image-packs/README.md
