@@ -161,11 +161,11 @@ Bump `version` in `package.json` and `apps/desktop/package.json`, then push a
 tag:
 
 ```bash
-git tag v0.1.0
+git tag v1.0.0
 ```
 
 ```bash
-git push origin v0.1.0
+git push origin v1.0.0
 ```
 
 GitHub Actions builds the Windows installer, both Mac disk images and the
@@ -173,7 +173,7 @@ Docker image, publishes the image to `ghcr.io`, and creates a draft release
 with the files attached. Check the draft, then publish it.
 
 If a release run fails, fix the problem on `main`, then use Run workflow on the
-Actions tab with the existing tag (for example `v0.1.0`) to release it again.
+Actions tab with the existing tag (for example `v1.0.0`) to release it again.
 
 ### Project layout
 
