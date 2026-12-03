@@ -2,11 +2,14 @@ import type { Transport } from '@videohub/hub-core';
 
 /** Talks to the Videohub through the server's WebSocket bridge (server/bridge.ts). */
 
-// The bridge is served from the same host as the page.
+// The bridge sits next to the page, so it also works behind a proxy path like /vhmacros/.
 const BRIDGE_URL = (() => {
   const loc = globalThis.location;
   if (!loc?.host) return 'ws://127.0.0.1:3000/bridge';
-  return `${loc.protocol === 'https:' ? 'wss' : 'ws'}://${loc.host}/bridge`;
+  const url = new URL('bridge', loc.href);
+  url.protocol = loc.protocol === 'https:' ? 'wss:' : 'ws:';
+  url.hash = url.search = '';
+  return url.href;
 })();
 const CONNECT_TIMEOUT_MS = 8_000;
 

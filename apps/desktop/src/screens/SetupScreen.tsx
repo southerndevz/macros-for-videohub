@@ -352,7 +352,8 @@ export const SetupScreen: React.FC<SetupScreenProps> = ({ connectingId, error, o
             value={ip}
             disabled={checking}
             onChange={(e) => {
-              setIp(e.target.value.replace(/[^0-9a-zA-Z.-]/g, ''));
+              // iOS shows a comma on the decimal pad in some regions
+              setIp(e.target.value.replace(/,/g, '.').replace(/[^0-9a-zA-Z.-]/g, ''));
               setIpError('');
               setUnreachable(false);
             }}
