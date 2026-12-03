@@ -1,7 +1,7 @@
 {
   "name": "@videohub/desktop",
   "productName": "Macros for Videohub",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Macro and salvo controller for Videohub video routers",
   "author": "Southern Developers",
   "license": "SEE LICENSE IN ../../LICENSE",
